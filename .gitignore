@@ -1,0 +1,34 @@
+# Build artifacts
+build/
+dist/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE / editor
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+*.tmp
+
+# Checkpoints & experiments
+experiments/*/checkpoints/
+experiments/*/logs/
+*.ckpt
+*.bin
+
+# OS files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo

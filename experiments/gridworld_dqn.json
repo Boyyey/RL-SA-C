@@ -1,0 +1,23 @@
+{
+  "env": {
+    "name": "gridworld",
+    "width": 5,
+    "height": 5,
+    "max_steps": 200
+  },
+  "algo": {
+    "type": "DQN",
+    "learning_rate": 1e-3,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_final": 0.05,
+    "epsilon_decay": 5000,
+    "batch_size": 32,
+    "replay_capacity": 50000
+  },
+  "run": {
+    "steps": 20000,
+    "eval_every": 1000,
+    "seed": 1337
+  }
+}
